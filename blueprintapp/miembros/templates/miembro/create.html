@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center fade-up">
+
+    <div class="col-md-7">
+        <div class="glass-card">
+
+            <h1 class="gradient-text mb-4">
+                Crear Miembro
+            </h1>
+
+            <form method="POST">
+
+                <div class="mb-4">
+                    <label class="mb-2">Nombre</label>
+                    <input type="text"
+                           name="nombre"
+                           class="form-control">
+                </div>
+
+                <div class="mb-4">
+                    <label class="mb-2">Correo</label>
+                    <input type="email"
+                           name="email"
+                           class="form-control">
+                </div>
+
+                <button class="btn btn-premium w-100">
+                    Guardar
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+{% endblock %}

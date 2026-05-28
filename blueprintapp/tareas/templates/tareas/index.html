@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="glass-card">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h1 class="gradient-text">
+
+            Gestión de Tareas
+
+        </h1>
+
+        <a href="{{ url_for('bp_tarea.create') }}"
+           class="btn btn-premium">
+
+            <i class="bi bi-plus-circle"></i>
+
+            Nueva Tarea
+
+        </a>
+
+    </div>
+
+    <div class="list-group">
+
+        {% for tarea in tareas %}
+
+        <div class="list-group-item p-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+
+                <div>
+
+                    <h4>{{ tarea.titulo }}</h4>
+
+                    <p class="mb-0 text-secondary">
+
+                        {{ tarea.descripcion }}
+
+                    </p>
+
+                </div>
+
+                <div class="d-flex gap-2">
+
+                    <a href="{{ url_for('bp_tarea.edit', id=tarea.id) }}"
+                       class="btn btn-warning">
+
+                        Editar
+
+                    </a>
+
+                    <form action="{{ url_for('bp_tarea.delete', id=tarea.id) }}"
+                          method="POST">
+
+                        <button class="btn btn-danger">
+
+                            Eliminar
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

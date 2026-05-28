@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="glass-card fade-up">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h1 class="gradient-text">
+            Miembros
+        </h1>
+
+        <a href="{{ url_for('bp_miembro.create') }}"
+           class="btn btn-premium">
+
+            Nuevo Miembro
+
+        </a>
+
+    </div>
+
+    <div class="list-group">
+
+        {% for item in miembros %}
+
+        <div class="list-group-item p-4 d-flex justify-content-between align-items-center">
+
+            <div>
+                <h5>{{ item.nombre }}</h5>
+                <small>{{ item.email }}</small>
+            </div>
+
+            <div class="d-flex gap-2">
+
+                <a href="{{ url_for('bp_miembro.edit', id=item.id) }}"
+                   class="btn btn-warning rounded-pill px-4">
+
+                    Editar
+
+                </a>
+
+                <form action="{{ url_for('bp_miembro.delete', id=item.id) }}"
+                      method="POST">
+
+                    <button class="btn btn-danger-soft rounded-pill px-4">
+
+                        Eliminar
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

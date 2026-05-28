@@ -1,0 +1,187 @@
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:linear-gradient(90deg,#ff6600,#ff3300);
+    padding:18px;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* TITULOS */
+
+.gradient-text{
+    color:#ff6600;
+}
+
+/* TARJETAS */
+
+.glass-card{
+    background:#1d1d1d;
+    border:2px solid #ff6600;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+
+/* BOTONES */
+
+.btn-premium{
+    background:#ff6600;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.btn-premium:hover{
+    background:#ff8800;
+}
+
+/* INPUTS */
+
+.form-control{
+    background:#2b2b2b;
+    border:1px solid #555;
+    color:white;
+}
+
+.form-control:focus{
+    background:#333;
+    color:white;
+    border-color:#ff6600;
+    box-shadow:none;
+}
+
+/* LISTA */
+
+.list-group-item{
+    background:#242424 !important;
+    color:white !important;
+    border:1px solid #444 !important;
+    margin-bottom:10px;
+    border-radius:12px !important;
+}body{
+    background:#0d0d0d !important;
+    color:white !important;
+    font-family:Arial, Helvetica, sans-serif;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#111 !important;
+    border-bottom:3px solid #ff6600;
+    padding:18px;
+}
+
+.navbar-brand{
+    color:#ff6600 !important;
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* TITULOS */
+
+.hero-title{
+    font-size:70px;
+    font-weight:900;
+    color:white;
+}
+
+.gradient-text{
+    color:#ff6600;
+}
+
+.hero-subtitle{
+    color:#aaa;
+    font-size:22px;
+}
+
+/* TARJETAS */
+
+.premium-card{
+    background:#1a1a1a;
+    border:2px solid #ff6600;
+    border-radius:25px;
+    padding:40px;
+    transition:.4s;
+    height:100%;
+    text-align:center;
+}
+
+.premium-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(255,102,0,.4);
+}
+
+.icon-box{
+    width:100px;
+    height:100px;
+    background:#ff6600;
+    border-radius:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto auto 30px;
+    font-size:45px;
+    color:white;
+}
+
+/* BOTONES */
+
+.btn-premium{
+    background:#ff6600 !important;
+    color:white !important;
+    border:none !important;
+    padding:15px !important;
+    border-radius:15px !important;
+    font-weight:bold;
+}
+
+.btn-premium:hover{
+    background:#ff8800 !important;
+}
+
+/* MIEMBROS */
+
+.glass-card{
+    background:#1b1b1b;
+    border:2px solid #ff6600;
+    border-radius:25px;
+    padding:35px;
+}
+
+.list-group-item{
+    background:#242424 !important;
+    color:white !important;
+    border:1px solid #333 !important;
+    margin-bottom:15px;
+    border-radius:15px !important;
+}
+
+/* INPUTS */
+
+.form-control{
+    background:#242424 !important;
+    border:1px solid #555 !important;
+    color:white !important;
+}
+
+.form-control:focus{
+    background:#2e2e2e !important;
+    color:white !important;
+    border-color:#ff6600 !important;
+    box-shadow:none !important;
+}

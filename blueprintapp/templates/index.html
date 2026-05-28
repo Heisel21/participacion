@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="text-center py-5">
+
+    <h1 class="hero-title">
+
+        Plataforma
+        <span class="gradient-text">
+            Inteligente
+        </span>
+
+    </h1>
+
+    <p class="hero-subtitle mt-3">
+
+        Sistema moderno de gestión de miembros y tareas.
+
+    </p>
+
+</section>
+
+<div class="row g-4 mt-4">
+
+    <!-- MIEMBROS -->
+
+    <div class="col-md-6">
+
+        <div class="premium-card">
+
+            <div class="icon-box">
+
+                <i class="bi bi-people-fill"></i>
+
+            </div>
+
+            <h2 class="mb-4">
+                Gestión de Miembros
+            </h2>
+
+            <p class="mb-4">
+
+                Administra usuarios y colaboradores.
+
+            </p>
+
+            <a href="{{ url_for('bp_miembro.index') }}"
+               class="btn btn-premium w-100">
+
+                Entrar
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- TAREAS -->
+
+    <div class="col-md-6">
+
+        <div class="premium-card">
+
+            <div class="icon-box">
+
+                <i class="bi bi-list-check"></i>
+
+            </div>
+
+            <h2 class="mb-4">
+                Gestión de Tareas
+            </h2>
+
+            <p class="mb-4">
+
+                Organiza actividades y productividad.
+
+            </p>
+
+            <a href="{{ url_for('bp_tarea.index') }}"
+               class="btn btn-premium w-100">
+
+                Entrar
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
